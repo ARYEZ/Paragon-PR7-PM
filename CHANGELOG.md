@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.2.5
+
+- The family list (`family.py`) knows the newest Paragon app: PR7-H (batch renamer and media manager),
+  so links between the apps and the PR7-U offer find it.
+
 ## 0.2.4
 
 - **Copied passwords stay out of Plasma's clipboard history** (Linux, PR7-OS): every copy now carries KDE's
